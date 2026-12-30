@@ -7121,7 +7121,7 @@
    "officeKey": "amstelveen",
    "status": 1,
    "statusKey": "beschikbaar",
-   "active": true,
+   "active": false,
    "street": "Burgemeester Haspelslaan",
    "city": "Amstelveen",
    "citySlug": "amstelveen",
@@ -7188,7 +7188,8 @@
    "updated": "2026-12-16",
    "firstSeen": "2026-11-03",
    "lastSeen": "2026-12-30",
-   "withdrawn": false
+   "withdrawn": true,
+   "withdrawnOn": "2026-12-30"
   },
   "11119632": {
    "id": "11119632",
